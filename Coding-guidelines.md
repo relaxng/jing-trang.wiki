@@ -1,4 +1,4 @@
-## Formatting
+### Formatting
 
 Indent by two spaces.
 
@@ -52,7 +52,7 @@ if (foo)
 
 (but you can use braces if you prefer).
 
-## Java version
+### Java version
 
 Code should take advantage of Java 5 language features such as generics, as well as Java 5 APIs. In particular,
 
@@ -62,7 +62,7 @@ Code should take advantage of Java 5 language features such as generics, as well
 
 Originally Jing and Trang were written to use Java 1.1 language features only, and not all code has yet been upgraded.
 
-## Subversion
+### Subversion
 
 Make sure new files get created with the right properties.  In particular, Java files should be created with `svn:eol-style=native`, so that they get checked out with native line endings on all platforms.  You can do this by finding your SVN config file and adding
 
