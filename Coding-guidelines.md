@@ -26,7 +26,7 @@ try {
   foo();
 }
 catch (FooException e) {
-}  
+}
 ```
 
 except for do/while, where the closing brace is on the same line as the while.
@@ -61,21 +61,3 @@ Code should take advantage of Java 5 language features such as generics, as well
  * use Iterator not Enumeration
 
 Originally Jing and Trang were written to use Java 1.1 language features only, and not all code has yet been upgraded.
-
-### Subversion
-
-Make sure new files get created with the right properties.  In particular, Java files should be created with `svn:eol-style=native`, so that they get checked out with native line endings on all platforms.  You can do this by finding your SVN config file and adding
-
-```
-[miscellany]
-enable-auto-props = yes
-
-[auto-props]
-*.java = svn:eol-style=native
-*.xml = svn:eol-style=native
-*.rng = svn:eol-style=native
-*.xsl = svn:eol-style=native
-*.rnc = svn:eol-style=native
-```
-
-On Windows Vista, my Subversion config file is in `C:\Users\jjc\AppData\Roaming\Subversion\config`.
